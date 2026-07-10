@@ -1,0 +1,361 @@
+/**
+ * Global Theme Styles
+ * Variables CSS para tema claro/oscuro con 3 paletas
+ */
+
+/* ============================================================================
+   VARIABLES CSS - MODO CLARO (DEFAULT)
+   ============================================================================ */
+
+:root[data-theme-mode="light"][data-theme-focus="hiit"],
+:root[data-theme-focus="hiit"] {
+  /* Alto Rendimiento / Fuerza - Claro */
+  --color-bg_primary: #FFFFFF;
+  --color-brand_accent: #E11D48;
+  --color-text_primary: #0F172A;
+  --color-text_secondary: #64748B;
+  --color-border: #E2E8F0;
+  --color-background_alt: #F8FAFC;
+  --color-success: #22C55E;
+  --color-warning: #EAB308;
+  --color-error: #EF4444;
+}
+
+:root[data-theme-mode="light"][data-theme-focus="analytics"],
+:root[data-theme-focus="analytics"] {
+  /* Técnica / Analítica - Claro */
+  --color-bg_primary: #F8FAFC;
+  --color-brand_accent: #0284C7;
+  --color-text_primary: #1E293B;
+  --color-text_secondary: #64748B;
+  --color-border: #E2E8F0;
+  --color-background_alt: #FFFFFF;
+  --color-success: #22C55E;
+  --color-warning: #EAB308;
+  --color-error: #EF4444;
+}
+
+:root[data-theme-mode="light"][data-theme-focus="wellness"],
+:root[data-theme-focus="wellness"] {
+  /* Fitness Moderno / Salud - Claro */
+  --color-bg_primary: #FCFBF9;
+  --color-brand_accent: #15803D;
+  --color-text_primary: #1C1917;
+  --color-text_secondary: #78716C;
+  --color-border: #E7E5E4;
+  --color-background_alt: #F5F5F4;
+  --color-success: #22C55E;
+  --color-warning: #EAB308;
+  --color-error: #EF4444;
+}
+
+/* ============================================================================
+   VARIABLES CSS - MODO OSCURO
+   ============================================================================ */
+
+:root[data-theme-mode="dark"][data-theme-focus="hiit"] {
+  /* Alto Rendimiento / Fuerza - Oscuro */
+  --color-bg_primary: #0F172A;
+  --color-brand_accent: #FB7185;
+  --color-text_primary: #F8FAFC;
+  --color-text_secondary: #CBD5E1;
+  --color-border: #334155;
+  --color-background_alt: #1E293B;
+  --color-success: #16A34A;
+  --color-warning: #CA8A04;
+  --color-error: #DC2626;
+}
+
+:root[data-theme-mode="dark"][data-theme-focus="analytics"] {
+  /* Técnica / Analítica - Oscuro */
+  --color-bg_primary: #020617;
+  --color-brand_accent: #38BDF8;
+  --color-text_primary: #E2E8F0;
+  --color-text_secondary: #94A3B8;
+  --color-border: #1E293B;
+  --color-background_alt: #0F172A;
+  --color-success: #16A34A;
+  --color-warning: #CA8A04;
+  --color-error: #DC2626;
+}
+
+:root[data-theme-mode="dark"][data-theme-focus="wellness"] {
+  /* Fitness Moderno / Salud - Oscuro */
+  --color-bg_primary: #18181B;
+  --color-brand_accent: #22C55E;
+  --color-text_primary: #F4F4F5;
+  --color-text_secondary: #A1A1AA;
+  --color-border: #3F3F46;
+  --color-background_alt: #27272A;
+  --color-success: #16A34A;
+  --color-warning: #CA8A04;
+  --color-error: #DC2626;
+}
+
+/* ============================================================================
+   ESTILOS BASE DEL DOCUMENTO
+   ============================================================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg_primary);
+  color: var(--color-text_primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -0.5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================================================
+   TIPOGRAFÍA
+   ============================================================================ */
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+  color: var(--color-text_primary);
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+  color: var(--color-text_primary);
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+  color: var(--color-text_primary);
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-text_primary);
+}
+
+h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text_primary);
+}
+
+h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text_primary);
+}
+
+p {
+  color: var(--color-text_secondary);
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--color-brand_accent);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* ============================================================================
+   COMPONENTES COMUNES
+   ============================================================================ */
+
+button {
+  background-color: var(--color-brand_accent);
+  color: var(--color-bg_primary);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+input,
+textarea,
+select {
+  background-color: var(--color-background_alt);
+  color: var(--color-text_primary);
+  border: 1px solid var(--color-border);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-brand_accent);
+  box-shadow: 0 0 0 3px rgba(var(--color-brand_accent), 0.1);
+}
+
+/* ============================================================================
+   UTILIDADES
+   ============================================================================ */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background-color: var(--color-background_alt);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--color-brand_accent);
+  color: var(--color-bg_primary);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.badge.success {
+  background-color: var(--color-success);
+}
+
+.badge.warning {
+  background-color: var(--color-warning);
+  color: var(--color-text_primary);
+}
+
+.badge.error {
+  background-color: var(--color-error);
+  color: white;
+}
+
+/* ============================================================================
+   EFECTOS DE TRANSICIÓN
+   ============================================================================ */
+
+.fade-in {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ============================================================================
+   RESPONSIVE
+   ============================================================================ */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+/* ============================================================================
+   PRINT STYLES
+   ============================================================================ */
+
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    border: 1px solid black;
+  }
+}

@@ -1,0 +1,247 @@
+/**
+ * Input Styles
+ */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.input-full-width {
+  width: 100%;
+}
+
+.input-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text_primary);
+  text-transform: capitalize;
+  letter-spacing: 0.25px;
+}
+
+.input-label.required::after {
+  content: ' *';
+  color: var(--color-error);
+  font-weight: 700;
+}
+
+/* ============================================================================
+   INPUT WRAPPER (for icons)
+   ============================================================================ */
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text_secondary);
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+.input-icon.prefix {
+  left: 0.75rem;
+}
+
+.input-icon.suffix {
+  right: 0.75rem;
+}
+
+/* ============================================================================
+   BASE INPUT STYLES
+   ============================================================================ */
+
+.input {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background-color: var(--color-bg_primary);
+  color: var(--color-text_primary);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--color-brand_accent);
+  box-shadow: 0 0 0 3px rgba(
+    var(--color-brand_accent-rgb),
+    0.1
+  );
+}
+
+.input:disabled {
+  background-color: var(--color-background_alt);
+  color: var(--color-text_secondary);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.input::placeholder {
+  color: var(--color-text_secondary);
+  opacity: 0.7;
+}
+
+/* ============================================================================
+   SIZES
+   ============================================================================ */
+
+.input-sm {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.input-sm.has-prefix {
+  padding-left: 2.25rem;
+}
+
+.input-sm.has-suffix {
+  padding-right: 2.25rem;
+}
+
+.input-md {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+}
+
+.input-md.has-prefix {
+  padding-left: 2.75rem;
+}
+
+.input-md.has-suffix {
+  padding-right: 2.75rem;
+}
+
+.input-lg {
+  padding: 1rem 1.25rem;
+  font-size: 1.125rem;
+}
+
+.input-lg.has-prefix {
+  padding-left: 3.25rem;
+}
+
+.input-lg.has-suffix {
+  padding-right: 3.25rem;
+}
+
+/* ============================================================================
+   TYPES (specific styles for different input types)
+   ============================================================================ */
+
+.input-email {
+  text-transform: lowercase;
+}
+
+.input-password {
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.2em;
+}
+
+.input-number {
+  text-align: right;
+}
+
+/* ============================================================================
+   STATE CLASSES (error, warning, success)
+   ============================================================================ */
+
+.input-error {
+  border-color: var(--color-error);
+  background-color: var(--color-error);
+  background-image: linear-gradient(
+    var(--color-bg_primary),
+    var(--color-bg_primary)
+  );
+  background-clip: padding-box;
+}
+
+.input-error:focus {
+  border-color: var(--color-error);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.input-warning {
+  border-color: var(--color-warning);
+  background-color: var(--color-warning);
+  background-image: linear-gradient(
+    var(--color-bg_primary),
+    var(--color-bg_primary)
+  );
+  background-clip: padding-box;
+}
+
+.input-warning:focus {
+  border-color: var(--color-warning);
+  box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.1);
+}
+
+.input-success {
+  border-color: var(--color-success);
+  background-color: var(--color-success);
+  background-image: linear-gradient(
+    var(--color-bg_primary),
+    var(--color-bg_primary)
+  );
+  background-clip: padding-box;
+}
+
+.input-success:focus {
+  border-color: var(--color-success);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.1);
+}
+
+/* ============================================================================
+   HELPER TEXT
+   ============================================================================ */
+
+.input-helper {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text_secondary);
+  margin-top: -0.25rem;
+}
+
+.input-helper.error {
+  color: var(--color-error);
+  font-weight: 500;
+}
+
+.input-helper.warning {
+  color: var(--color-warning);
+  font-weight: 500;
+}
+
+.input-helper.success {
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+/* ============================================================================
+   RESPONSIVE
+   ============================================================================ */
+
+@media (max-width: 480px) {
+  .input-label {
+    font-size: 0.8125rem;
+  }
+
+  .input {
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+
+  .input-lg {
+    padding: 0.875rem 1.125rem;
+    font-size: 1rem;
+  }
+}
