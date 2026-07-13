@@ -1,7 +1,3 @@
-/**
- * Card Styles
- */
-
 .card {
   background-color: var(--color-bg_primary);
   border-radius: 0.75rem;
@@ -10,26 +6,17 @@
   border: 1px solid var(--color-border);
 }
 
-/* ============================================================================
-   VARIANTS
-   ============================================================================ */
-
 .card-default {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .card-outlined {
   border: 2px solid var(--color-border);
-  box-shadow: none;
 }
 
 .card-elevated {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
-
-/* ============================================================================
-   INTERACTIVE STATES
-   ============================================================================ */
 
 .card-hoverable {
   cursor: pointer;
@@ -37,23 +24,8 @@
 
 .card-hoverable:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
   border-color: var(--color-brand_accent);
 }
-
-.card-hoverable:focus {
-  outline: 2px solid var(--color-brand_accent);
-  outline-offset: 2px;
-}
-
-.card-hoverable:active {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-/* ============================================================================
-   STRUCTURE
-   ============================================================================ */
 
 .card-header {
   padding: 1.5rem;
@@ -70,14 +42,12 @@
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--color-text_primary);
-  letter-spacing: -0.5px;
 }
 
 .card-subtitle {
   margin: 0.5rem 0 0;
   font-size: 0.875rem;
   color: var(--color-text_secondary);
-  font-weight: 500;
 }
 
 .card-content {
@@ -91,61 +61,4 @@
   background-color: var(--color-background_alt);
   display: flex;
   gap: 0.75rem;
-  align-items: center;
-  justify-content: flex-end;
 }
-
-/* ============================================================================
-   RESPONSIVE
-   ============================================================================ */
-
-@media (max-width: 768px) {
-  .card {
-    border-radius: 0.5rem;
-  }
-
-  .card-header,
-  .card-title-section,
-  .card-content,
-  .card-footer {
-    padding: 1rem;
-  }
-
-  .card-title {
-    font-size: 1.125rem;
-  }
-
-  .card-footer {
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: stretch;
-  }
-}
-
-@media (max-width: 480px) {
-  .card {
-    border-radius: 0.375rem;
-  }
-
-  .card-header,
-  .card-title-section,
-  .card-content,
-  .card-footer {
-    padding: 0.75rem;
-  }
-
-  .card-title {
-    font-size: 1rem;
-  }
-
-  .card-subtitle {
-    font-size: 0.75rem;
-  }
-
-  .card-footer {
-    gap: 0.5rem;
-  }
-}
-
-</content>
-</invoke>

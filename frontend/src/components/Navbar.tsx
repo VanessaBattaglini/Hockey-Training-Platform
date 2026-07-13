@@ -4,7 +4,6 @@
  */
 
 import React, { useState } from 'react';
-import './Navbar.css';
 
 interface NavItem {
   label: string;

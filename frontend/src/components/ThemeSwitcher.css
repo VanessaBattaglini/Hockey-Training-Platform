@@ -1,151 +1,29 @@
-/**
- * ThemeSwitcher Styles
- */
-
 .theme-switcher {
-  display: flex;
-  gap: 1rem;
+  display: inline-flex;
   align-items: center;
-  padding: 1rem;
-  background-color: var(--color-background_alt);
-  border-radius: 0.75rem;
-  border: 1px solid var(--color-border);
-  flex-wrap: wrap;
-}
-
-/* ============================================================================
-   MODE TOGGLE (Light/Dark)
-   ============================================================================ */
-
-.theme-mode-toggle {
-  display: flex;
   gap: 0.5rem;
-  background-color: var(--color-bg_primary);
-  padding: 0.25rem;
-  border-radius: 0.5rem;
+  background-color: var(--color-background_alt);
   border: 1px solid var(--color-border);
+  border-radius: 2rem;
+  padding: 0.375rem;
 }
 
-.mode-btn {
-  width: 40px;
-  height: 40px;
-  padding: 0;
+.theme-switcher button {
+  background: none;
   border: none;
-  background: transparent;
-  font-size: 1.5rem;
+  font-size: 1.125rem;
   cursor: pointer;
-  border-radius: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  border-radius: 1rem;
   transition: all 0.2s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: none;
-}
-
-.mode-btn:hover {
-  transform: none;
-  box-shadow: none;
-  background-color: var(--color-background_alt);
-}
-
-.mode-btn.active {
-  background-color: var(--color-brand_accent);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-}
-
-/* ============================================================================
-   FOCUS AREA SELECTOR (Paletas de colores)
-   ============================================================================ */
-
-.theme-focus-selector {
-  display: flex;
-  gap: 0.5rem;
-  flex: 1;
-  min-width: 300px;
-}
-
-.focus-btn {
-  flex: 1;
-  background: linear-gradient(135deg, var(--color-background_alt) 0%, var(--color-bg_primary) 100%);
-  border: 2px solid var(--color-border);
   color: var(--color-text_primary);
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  box-shadow: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
 }
 
-.focus-btn:hover {
-  transform: none;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  border-color: var(--color-brand_accent);
-}
-
-.focus-btn.active {
-  background: linear-gradient(135deg, var(--color-brand_accent) 0%, var(--color-brand_accent) 100%);
+.theme-switcher button.active {
+  background-color: var(--color-brand_accent);
   color: var(--color-bg_primary);
-  border-color: var(--color-brand_accent);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
-.focus-label {
-  display: inline-block;
-  white-space: nowrap;
-}
-
-/* ============================================================================
-   RESPONSIVE
-   ============================================================================ */
-
-@media (max-width: 768px) {
-  .theme-switcher {
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  .theme-focus-selector {
-    width: 100%;
-    min-width: auto;
-    flex-direction: column;
-  }
-
-  .focus-btn {
-    width: 100%;
-  }
-
-  .focus-label {
-    font-size: 0.75rem;
-  }
-
-  .mode-btn {
-    width: 35px;
-    height: 35px;
-    font-size: 1.25rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .theme-switcher {
-    padding: 0.75rem;
-  }
-
-  .focus-btn {
-    padding: 0.375rem 0.75rem;
-    font-size: 0.75rem;
-  }
-
-  .focus-label {
-    display: none;
-  }
-
-  .focus-btn::before {
-    content: attr(title);
-  }
+.theme-switcher button:hover:not(.active) {
+  background-color: var(--color-border);
 }

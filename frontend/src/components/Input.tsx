@@ -3,8 +3,7 @@
  * Componente de entrada de datos reutilizable
  */
 
-import React, { useState } from 'react';
-import './Input.css';
+import React from 'react';
 
 interface InputProps {
   label?: string;
